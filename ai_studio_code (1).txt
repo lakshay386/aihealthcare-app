@@ -1,0 +1,15 @@
+import SEO from '../components/common/SEO';
+// ... rest of imports
+
+export default function Home() {
+  return (
+    <>
+      <SEO 
+        title="Home" 
+        description="LifeLine AI is the fastest way to get medical help. Locate ambulances and hospitals in seconds."
+        path="/"
+      />
+      {/* Existing Home Components */}
+    </>
+  );
+}
